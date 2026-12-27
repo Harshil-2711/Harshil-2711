@@ -52,6 +52,9 @@ I am strengthening my foundations in data structures, algorithms, statistics and
 
 ## Connect
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Harshil%20Jain-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshil-jain-775318416/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Harshil__2711-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Harshil_2711/)
+
 [![GitHub](https://img.shields.io/badge/GitHub-Harshil--2711-181717?style=for-the-badge&logo=github)](https://github.com/Harshil-2711)
 
 <div align="center">
