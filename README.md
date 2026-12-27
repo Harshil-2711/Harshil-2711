@@ -5,7 +5,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=550&lines=Learning+AI+%26+Machine+Learning;Solving+Problems.+Building+Solutions.;Exploring+Data+Science+%26+Software+Design" alt="Learning AI and building solutions"/>
 
 [![Problems solved](https://img.shields.io/badge/Coding%20problems-470%2B-2563eb?style=for-the-badge)](#problem-solving--learning)
-[![GPA](https://img.shields.io/badge/First--year%20GPA-9.3-4338ca?style=for-the-badge)](#about-me)
 [![Leadership](https://img.shields.io/badge/Heapify-Tech%20Lead-0891b2?style=for-the-badge)](#about-me)
 
 </div>
