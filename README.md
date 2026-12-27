@@ -5,7 +5,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=550&lines=Learning+AI+%26+Machine+Learning;Solving+Problems.+Building+Solutions.;Exploring+Data+Science+%26+Software+Design" alt="Learning AI and building solutions"/>
 
 [![Problems solved](https://img.shields.io/badge/Coding%20problems-470%2B-2563eb?style=for-the-badge)](#problem-solving--learning)
-[![Leadership](https://img.shields.io/badge/Heapify-Tech%20Lead-0891b2?style=for-the-badge)](#about-me)
 
 </div>
 
@@ -15,7 +14,6 @@ I'm an Artificial Intelligence & Data Science undergraduate at **Ramaiah Institu
 
 - Currently learning and practising **AI/ML and Data Science**.
 - Building **SplitSync**, an expense-sharing Android application.
-- Serving as **Tech Lead at Heapify Global Community**.
 - Interested in software architecture, problem-solving and AI-assisted development.
 
 ## Featured projects
