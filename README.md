@@ -14,7 +14,7 @@
 
 ## 01 / About me
 
-AI & Data Science undergraduate at **Ramaiah Institute of Technology, Bengaluru**. I enjoy exploring how algorithms and intelligent systems can solve everyday problems, and building practical applications through AI-assisted development.
+Second-year AI & Data Science undergraduate at **Ramaiah Institute of Technology, Bengaluru**. I enjoy exploring how algorithms and intelligent systems can solve everyday problems, and building practical applications through AI-assisted development.
 
 <table width="100%">
 <tr>
