@@ -1,20 +1,33 @@
-![Harshil Jain — Second-year AI & Data Science undergraduate](assets/profile-header.svg)
+![Harshil Jain — Second-year AI & Data Science undergraduate at MSRIT](assets/profile-header.svg)
 
-[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/harshil-jain-775318416/) &nbsp; [![LeetCode](assets/leetcode.svg)](https://leetcode.com/u/Harshil_2711/) &nbsp; [![GitHub](assets/github.svg)](https://github.com/Harshil-2711)
+<p align="center">
+<a href="https://www.linkedin.com/in/harshil-jain-775318416/"><img src="assets/linkedin.svg" alt="LinkedIn" width="154"/></a>
+<a href="https://leetcode.com/u/Harshil_2711/"><img src="assets/leetcode.svg" alt="LeetCode" width="154"/></a>
+<a href="https://github.com/Harshil-2711"><img src="assets/github.svg" alt="GitHub" width="154"/></a>
+</p>
 
-## About me
+## ![About me](assets/section-about.svg)
 
-Second-year **AI & Data Science undergraduate** at **Ramaiah Institute of Technology, Bengaluru**. I enjoy exploring how algorithms and intelligent systems can solve everyday problems, and building practical applications through AI-assisted development.
+I'm a second-year **Artificial Intelligence & Data Science undergraduate** at **Ramaiah Institute of Technology, Bengaluru**. I'm particularly interested in AI/ML, data science and building practical applications that solve real problems.
 
 | Currently building | Currently exploring |
 | :--- | :--- |
-| SplitSync — an Android application for simplifying shared expenses. | Machine learning, data science, DSA and software architecture. |
+| **[SplitSync](https://github.com/Harshil-2711/SplitSync)** — group expense management | Machine learning, data science, DSA and software architecture |
 
-## Selected work
+## ![Technical toolkit](assets/section-skills.svg)
+
+![Programming and tools: C, C++, Python, Git and GitHub. Currently learning: SQL, machine learning, artificial intelligence and data science.](assets/toolkit.svg)
+
+## ![Selected projects](assets/section-projects.svg)
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="34%" valign="middle">
+
+[![SplitSync — conceptual illustration of shared balances](assets/project-splitsync.svg)](https://github.com/Harshil-2711/SplitSync)
+
+</td>
+<td width="66%" valign="top">
 
 ### [SplitSync ↗](https://github.com/Harshil-2711/SplitSync)
 
@@ -22,10 +35,17 @@ Second-year **AI & Data Science undergraduate** at **Ramaiah Institute of Techno
 
 Group and family-wise expense splitting, balance calculation and settlement workflows.
 
-**My focus:** Product design, architecture and testing with AI-assisted development.
+**My focus:** Product design, system architecture and testing through AI-assisted development.
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td width="34%" valign="middle">
+
+[![EXTSCOPE — conceptual illustration of an extension risk analysis workflow](assets/project-extscope.svg)](https://github.com/Harshil-2711/EXTSCOPE-)
+
+</td>
+<td width="66%" valign="top">
 
 ### [EXTSCOPE ↗](https://github.com/Harshil-2711/EXTSCOPE-)
 
@@ -36,7 +56,12 @@ Browser extension risk analysis using Forward Chaining, CART Decision Trees and 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="34%" valign="middle">
+
+[![Reflections AI Journal — conceptual illustration of AI-guided journaling](assets/project-reflections.svg)](https://github.com/Harshil-2711/reflections-ai-journal)
+
+</td>
+<td width="66%" valign="top">
 
 ### [Reflections AI Journal ↗](https://github.com/Harshil-2711/reflections-ai-journal)
 
@@ -48,24 +73,33 @@ Gemini-powered personal journaling with multiple reflection perspectives and aut
 </tr>
 </table>
 
-## Problem solving & learning
+## ![Problem solving & practice](assets/section-practice.svg)
 
-**470+ coding problems solved across platforms.** 
+<table width="100%">
+<tr>
+<td width="30%" align="center">
+
+<h1>470+</h1>
+
+Coding problems solved across platforms
+
+</td>
+<td width="70%" valign="top">
+
+**Learning by doing**
 
 - [Feature Extraction](https://github.com/Harshil-2711/FeatureExtraction) — ML practice
 - [Data Visualization](https://github.com/Harshil-2711/Data_Visualization) — Data Science practice
 - [Bank Management](https://github.com/Harshil-2711/Bank_Management) — Python programming
 
-## Technical toolkit
+</td>
+</tr>
+</table>
 
-![Programming and tools: C, C++, Python, Git and GitHub](assets/toolkit.svg)
+## ![GitHub activity](assets/section-activity.svg)
 
-**Currently learning:** SQL · Machine Learning · Artificial Intelligence · Data Science
-
-## GitHub activity
-
-[View my latest contributions and activity ↗](https://github.com/Harshil-2711#contributions)
+[Explore my repositories](https://github.com/Harshil-2711?tab=repositories) · [View contribution activity](https://github.com/Harshil-2711#contributions)
 
 ---
 
-*Learning AI. Solving problems. Building real-world solutions.*
+<p align="center"><em>Learning AI. Solving problems. Building real-world solutions.</em></p>
