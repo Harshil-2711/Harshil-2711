@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/landscape-banner.png" alt="Harshil Jain" width="100%">
+  <img src="assets/landscape-banner-v2.png" alt="Harshil Jain — AI/ML, Data Science, Problem Solving" width="100%">
 </p>
 
 <p align="center">
