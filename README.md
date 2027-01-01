@@ -1,104 +1,55 @@
-![Harshil Jain — Second-year AI & Data Science undergraduate at MSRIT](assets/profile-header.svg)
-
 <p align="center">
-<a href="https://www.linkedin.com/in/harshil-jain-775318416/"><img src="assets/linkedin.svg" alt="LinkedIn" width="154"/></a>
-<a href="https://leetcode.com/u/Harshil_2711/"><img src="assets/leetcode.svg" alt="LeetCode" width="154"/></a>
-<a href="https://github.com/Harshil-2711"><img src="assets/github.svg" alt="GitHub" width="154"/></a>
+  <img src="assets/landscape-banner.png" alt="Harshil Jain" width="100%">
 </p>
 
-## ![About me](assets/section-about.svg)
+<p align="center">
+  <strong>Second-year B.E. · Artificial Intelligence &amp; Data Science · MSRIT, Bengaluru</strong>
+</p>
 
-I'm a second-year **Artificial Intelligence & Data Science undergraduate** at **Ramaiah Institute of Technology, Bengaluru**. I'm particularly interested in AI/ML, data science and building practical applications that solve real problems.
+<p align="center">
+  <a href="https://www.linkedin.com/in/harshil-jain-775318416/"><img src="assets/connect-linkedin.svg" alt="LinkedIn" width="126"></a>
+  <a href="https://leetcode.com/u/Harshil_2711/"><img src="assets/connect-leetcode.svg" alt="LeetCode" width="126"></a>
+  <a href="https://github.com/Harshil-2711"><img src="assets/connect-github.svg" alt="GitHub" width="126"></a>
+</p>
 
-| Currently building | Currently exploring |
+<p align="center">
+  I'm an AI &amp; Data Science undergraduate at <strong>Ramaiah Institute of Technology</strong>. I enjoy practicing AI/ML, exploring data science, solving algorithmic problems and building applications that address real-world needs. Currently working on SplitSync while strengthening my fundamentals in machine learning and data structures.
+</p>
+
+<h2 align="center">Technology Stack</h2>
+
+<p align="center">
+  <img src="assets/stack-sunset.svg" alt="Programming and tools: C, C++, Python, HTML, CSS, Git, GitHub" width="100%">
+</p>
+<p align="center"><strong>Currently learning:</strong> Machine Learning · Artificial Intelligence · Data Science · SQL · DSA</p>
+
+<h2 align="center">GitHub Stats</h2>
+<p align="center">
+  <a href="https://github.com/Harshil-2711?tab=repositories"><img src="assets/repository-stats.svg" alt="13 public repositories, including 11 non-fork project repositories and five primary languages. Primary languages by project repository: Python 4, HTML 3, Jupyter Notebook 2, TypeScript 1, Kotlin 1." width="100%"></a>
+</p>
+<p align="center">
+  <sub>Repository snapshot · 1 Jan 2027 · Language counts are repository primary languages, not a measure of personal proficiency.</sub>
+</p>
+<p align="center"><a href="https://github.com/Harshil-2711#contributions">View live GitHub contributions</a> · <a href="https://github.com/Harshil-2711?tab=repositories">Browse repositories</a></p>
+
+<h2 align="center">Featured Projects</h2>
+
+| Project | What it does |
 | :--- | :--- |
-| **[SplitSync](https://github.com/Harshil-2711/SplitSync)** — group expense management | Machine learning, data science, DSA and software architecture |
+| **[EXTSCOPE](https://github.com/Harshil-2711/EXTSCOPE-)** | Browser-extension risk analysis using Forward Chaining, CART Decision Trees and Gaussian Naive Bayes. |
+| **[SplitSync](https://github.com/Harshil-2711/SplitSync)** | Android group and family expense management with balance calculation and settlement workflows. In development; my focus is product architecture and testing through AI-assisted development. |
+| **[Reflections AI Journal](https://github.com/Harshil-2711/reflections-ai-journal)** | Gemini-powered journaling with multiple reflection perspectives and authenticated journal storage. |
+| **[Feature Extraction](https://github.com/Harshil-2711/FeatureExtraction)** · **[Data Visualization](https://github.com/Harshil-2711/Data_Visualization)** | Hands-on machine learning and data science practice. |
+| **[ShopEase](https://github.com/Harshil-2711/ShopEase)** | A work-in-progress e-commerce website built while learning HTML and CSS. |
+| **[Bank Management](https://github.com/Harshil-2711/Bank_Management)** | Python programming practice. |
 
-## ![Technical toolkit](assets/section-skills.svg)
+<h2 align="center">Problem Solving</h2>
 
-![Programming and tools: C, C++, Python, Git and GitHub. Currently learning: SQL, machine learning, artificial intelligence and data science.](assets/toolkit.svg)
-
-## ![Selected projects](assets/section-projects.svg)
-
-<table width="100%">
-<tr>
-<td width="34%" valign="middle">
-
-[![SplitSync — conceptual illustration of shared balances](assets/project-splitsync.svg)](https://github.com/Harshil-2711/SplitSync)
-
-</td>
-<td width="66%" valign="top">
-
-### [SplitSync ↗](https://github.com/Harshil-2711/SplitSync)
-
-<sub>FINTECH · ANDROID · IN DEVELOPMENT</sub>
-
-Group and family-wise expense splitting, balance calculation and settlement workflows.
-
-**My focus:** Product design, system architecture and testing through AI-assisted development.
-
-</td>
-</tr>
-<tr>
-<td width="34%" valign="middle">
-
-[![EXTSCOPE — conceptual illustration of an extension risk analysis workflow](assets/project-extscope.svg)](https://github.com/Harshil-2711/EXTSCOPE-)
-
-</td>
-<td width="66%" valign="top">
-
-### [EXTSCOPE ↗](https://github.com/Harshil-2711/EXTSCOPE-)
-
-<sub>APPLIED AI · SECURITY</sub>
-
-Browser extension risk analysis using Forward Chaining, CART Decision Trees and Gaussian Naive Bayes.
-
-</td>
-</tr>
-<tr>
-<td width="34%" valign="middle">
-
-[![Reflections AI Journal — conceptual illustration of AI-guided journaling](assets/project-reflections.svg)](https://github.com/Harshil-2711/reflections-ai-journal)
-
-</td>
-<td width="66%" valign="top">
-
-### [Reflections AI Journal ↗](https://github.com/Harshil-2711/reflections-ai-journal)
-
-<sub>GENERATIVE AI · WEB APPLICATION</sub>
-
-Gemini-powered personal journaling with multiple reflection perspectives and authenticated journal storage.
-
-</td>
-</tr>
-</table>
-
-## ![Problem solving & practice](assets/section-practice.svg)
-
-<table width="100%">
-<tr>
-<td width="30%" align="center">
-
-<h1>470+</h1>
-
-Coding problems solved across platforms
-
-</td>
-<td width="70%" valign="top">
-
-**Learning by doing**
-
-- [Feature Extraction](https://github.com/Harshil-2711/FeatureExtraction) — ML practice
-- [Data Visualization](https://github.com/Harshil-2711/Data_Visualization) — Data Science practice
-- [Bank Management](https://github.com/Harshil-2711/Bank_Management) — Python programming
-
-</td>
-</tr>
-</table>
-
-## ![GitHub activity](assets/section-activity.svg)
-
-[Explore my repositories](https://github.com/Harshil-2711?tab=repositories) · [View contribution activity](https://github.com/Harshil-2711#contributions)
+<p align="center">
+  <strong>470+ coding problems solved across platforms</strong><br>
+  Practicing data structures, algorithms and problem-solving fundamentals.
+</p>
+<p align="center"><a href="https://leetcode.com/u/Harshil_2711/">Explore my LeetCode profile</a></p>
 
 ---
 
